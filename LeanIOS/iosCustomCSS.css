@@ -1,0 +1,12 @@
+.mediclog-ios-tutorial-safe-area,
+.mediclog-ios-tutorial-safe-area body,
+.mediclog-ios-tutorial-safe-area main,
+.mediclog-ios-tutorial-safe-area [role="main"] {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 96px) !important;
+}
+
+.mediclog-ios-tutorial-safe-area .mediclog-ios-tutorial-spacer {
+    height: calc(env(safe-area-inset-bottom, 0px) + 96px);
+    flex: 0 0 auto;
+    pointer-events: none;
+}
